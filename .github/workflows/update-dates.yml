@@ -32,3 +32,6 @@ jobs:
             git commit -m "Auto: mise à jour dateModified/sitemap [skip ci]"
             git push
           fi
+
+      - name: Signaler les pages modifiées à IndexNow (Bing, ChatGPT Search, Copilot)
+        run: python3 scripts/indexnow.py
