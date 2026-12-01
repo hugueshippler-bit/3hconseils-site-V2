@@ -10,14 +10,14 @@
   :root {
     --creme: #F5F0E8;
     --noir: #111111;
-    --dore: #B8962E;
-    --dore-light: #D4AE5A;
+    --dore: #D2B55C;
+    --dore-light: #DFCB8C;
     --blanc: #FFFFFF;
     --gris-clair: #E8E3DB;
     --gris-texte: #555555;
     --assertif: #1D9E75;
     --agressif: #C0392B;
-    --fuite: #B8962E;
+    --fuite: #D2B55C;
     --abandon: #534AB7;
     --font-titre: Georgia, 'Times New Roman', serif;
     --font-corps: 'Segoe UI', system-ui, -apple-system, sans-serif;
@@ -560,7 +560,7 @@
 <footer role="contentinfo" style="background:#111111;color:rgba(255,255,255,0.75);padding:48px 24px 24px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;">
   <div style="max-width:1100px;margin:0 auto;display:flex;flex-wrap:wrap;gap:40px;justify-content:space-between;">
     <div style="flex:1 1 220px;min-width:220px;">
-      <h3 style="color:#B8962E;font-size:16px;margin:0 0 10px;">3H Conseils</h3>
+      <h3 style="color:#D2B55C;font-size:16px;margin:0 0 10px;">3H Conseils</h3>
       <p style="margin:0 0 6px;font-size:14px;">Coaching · Formation · Préparation mentale</p>
       <p style="margin:0 0 6px;font-size:14px;">300 rue des Cumines, 42580 L'Étrat</p>
       <p style="margin:0 0 6px;font-size:14px;"><a href="tel:+33609982202" style="color:rgba(255,255,255,0.75);text-decoration:none;">06 09 98 22 02</a></p>
@@ -570,7 +570,7 @@
       </a>
     </div>
     <div style="flex:1 1 160px;min-width:160px;">
-      <h3 style="color:#B8962E;font-size:16px;margin:0 0 10px;">Navigation</h3>
+      <h3 style="color:#D2B55C;font-size:16px;margin:0 0 10px;">Navigation</h3>
       <ul style="list-style:none;margin:0;padding:0;">
         <li style="margin:0 0 8px;"><a href="formations.html" style="color:rgba(255,255,255,0.75);text-decoration:none;font-size:14px;">Formations</a></li>
         <li style="margin:0 0 8px;"><a href="coaching.html" style="color:rgba(255,255,255,0.75);text-decoration:none;font-size:14px;">Coaching</a></li>
@@ -581,7 +581,7 @@
       </ul>
     </div>
     <div style="flex:1 1 180px;min-width:180px;">
-      <h3 style="color:#B8962E;font-size:16px;margin:0 0 10px;">Légal &amp; qualité</h3>
+      <h3 style="color:#D2B55C;font-size:16px;margin:0 0 10px;">Légal &amp; qualité</h3>
       <ul style="list-style:none;margin:0;padding:0;">
         <li style="margin:0 0 8px;"><a href="mentions-legales.html" style="color:rgba(255,255,255,0.75);text-decoration:none;font-size:14px;">Mentions légales</a></li>
         <li style="margin:0 0 8px;"><a href="confidentialite.html" style="color:rgba(255,255,255,0.75);text-decoration:none;font-size:14px;">Politique RGPD</a></li>
@@ -678,7 +678,7 @@ const THEMES = [
 const COULEURS = {
   assertif: '#1D9E75',
   agressif: '#C0392B',
-  fuite:    '#B8962E',
+  fuite:    '#D2B55C',
   abandon:  '#534AB7'
 };
 
@@ -841,9 +841,9 @@ function dessinerLosange(scores) {
     if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
   });
   ctx.closePath();
-  ctx.fillStyle = 'rgba(184,150,46,0.15)';
+  ctx.fillStyle = 'rgba(210,181,92,0.15)';
   ctx.fill();
-  ctx.strokeStyle = '#B8962E';
+  ctx.strokeStyle = '#D2B55C';
   ctx.lineWidth = 2;
   ctx.stroke();
 

@@ -11,7 +11,7 @@ Corrige les deux problèmes identifiés par Hugues (03/08/2026) :
 Palette de marque (charte v4.0) :
     Noir  #111111
     Crème #F5F0E8
-    Doré  #A5915C
+    Doré  #D2B55C (or logo 2027)
 
 Usage :
     python3 generate_story_slide.py --type citation --text "..." --out out/1-citation.png
@@ -33,7 +33,7 @@ from PIL import Image, ImageDraw, ImageFont
 W, H = 1080, 1920
 NOIR = (17, 17, 17)
 CREME = (245, 240, 232)
-DORE = (165, 145, 92)
+DORE = (210, 181, 92)
 
 
 def typo_fr(s):
@@ -106,9 +106,9 @@ def draw_frame(draw):
 
 
 LOGO_CANDIDATES = [
-    os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets", "img", "logo-3hconseils-v2.png"),
-    os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets", "img", "logo-3hconseils-v2.png"),
-    "/home/claude/repo/assets/img/logo-3hconseils-v2.png",
+    os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets", "img", "logo-3hconseils-2027.png"),
+    os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets", "img", "logo-3hconseils-2027.png"),
+    "/home/claude/repo/assets/img/logo-3hconseils-2027.png",
 ]
 
 

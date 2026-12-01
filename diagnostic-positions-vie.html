@@ -12,9 +12,9 @@
 <meta property="og:url" content="https://www.3hconseils.com/diagnostic-positions-vie">
 <style>
   :root {
-    --creme:#F5F0E8; --noir:#111111; --dore:#B8962E; --dore-l:#D4AE5A;
+    --creme:#F5F0E8; --noir:#111111; --dore:#D2B55C; --dore-l:#DFCB8C;
     --blanc:#FFFFFF; --gris-cl:#E8E3DB; --gris:#555555;
-    --assertif:#1D9E75; --agressif:#C0392B; --fuite:#B8962E; --abandon:#534AB7;
+    --assertif:#1D9E75; --agressif:#C0392B; --fuite:#D2B55C; --abandon:#534AB7;
     --f-titre: Georgia,'Times New Roman',serif;
     --f-corps:'Segoe UI',system-ui,-apple-system,sans-serif;
   }
@@ -38,7 +38,7 @@
   .hero h1 span{color:var(--dore)}
   .hero-desc{max-width:600px;margin:.75rem auto 0;color:rgba(255,255,255,.7);font-size:14px;line-height:1.7}
   .hero-badges{display:flex;justify-content:center;gap:1rem;margin-top:1.25rem;flex-wrap:wrap}
-  .badge{background:rgba(184,150,46,.18);border:1px solid rgba(184,150,46,.4);color:var(--dore);font-size:12px;padding:4px 14px;letter-spacing:.04em}
+  .badge{background:rgba(210,181,92,.18);border:1px solid rgba(210,181,92,.4);color:var(--dore);font-size:12px;padding:4px 14px;letter-spacing:.04em}
 
   /* MAIN */
   main{max-width:760px;margin:0 auto;padding:2rem 1.5rem 4rem}
@@ -263,7 +263,7 @@
 <footer role="contentinfo" style="background:#111111;color:rgba(255,255,255,0.75);padding:48px 24px 24px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;">
   <div style="max-width:1100px;margin:0 auto;display:flex;flex-wrap:wrap;gap:40px;justify-content:space-between;">
     <div style="flex:1 1 220px;min-width:220px;">
-      <h3 style="color:#B8962E;font-size:16px;margin:0 0 10px;">3H Conseils</h3>
+      <h3 style="color:#D2B55C;font-size:16px;margin:0 0 10px;">3H Conseils</h3>
       <p style="margin:0 0 6px;font-size:14px;">Coaching · Formation · Préparation mentale</p>
       <p style="margin:0 0 6px;font-size:14px;">300 rue des Cumines, 42580 L'Étrat</p>
       <p style="margin:0 0 6px;font-size:14px;"><a href="tel:+33609982202" style="color:rgba(255,255,255,0.75);text-decoration:none;">06 09 98 22 02</a></p>
@@ -273,7 +273,7 @@
       </a>
     </div>
     <div style="flex:1 1 160px;min-width:160px;">
-      <h3 style="color:#B8962E;font-size:16px;margin:0 0 10px;">Navigation</h3>
+      <h3 style="color:#D2B55C;font-size:16px;margin:0 0 10px;">Navigation</h3>
       <ul style="list-style:none;margin:0;padding:0;">
         <li style="margin:0 0 8px;"><a href="formations.html" style="color:rgba(255,255,255,0.75);text-decoration:none;font-size:14px;">Formations</a></li>
         <li style="margin:0 0 8px;"><a href="coaching.html" style="color:rgba(255,255,255,0.75);text-decoration:none;font-size:14px;">Coaching</a></li>
@@ -284,7 +284,7 @@
       </ul>
     </div>
     <div style="flex:1 1 180px;min-width:180px;">
-      <h3 style="color:#B8962E;font-size:16px;margin:0 0 10px;">Légal &amp; qualité</h3>
+      <h3 style="color:#D2B55C;font-size:16px;margin:0 0 10px;">Légal &amp; qualité</h3>
       <ul style="list-style:none;margin:0;padding:0;">
         <li style="margin:0 0 8px;"><a href="mentions-legales.html" style="color:rgba(255,255,255,0.75);text-decoration:none;font-size:14px;">Mentions légales</a></li>
         <li style="margin:0 0 8px;"><a href="confidentialite.html" style="color:rgba(255,255,255,0.75);text-decoration:none;font-size:14px;">Politique RGPD</a></li>
@@ -369,7 +369,7 @@ const DOM_INFO = {
     texte:"Votre style principal est le retrait. Résignation, repli, sentiment d'impuissance vis-à-vis de vous-même et des autres. Cette position demande une vigilance particulière : installée durablement, elle peut être associée à des états dépressifs. Un accompagnement professionnel peut être précieux."}
 };
 
-const COLS = {assertif:'#1D9E75', agressif:'#C0392B', fuite:'#B8962E', abandon:'#534AB7'};
+const COLS = {assertif:'#1D9E75', agressif:'#C0392B', fuite:'#D2B55C', abandon:'#534AB7'};
 let scoresGlobaux = null;
 
 function buildUI(){
@@ -509,8 +509,8 @@ function dessinerLosange(sc){
     const x=cx+Math.cos(a.angle)*r,y=cy+Math.sin(a.angle)*r;
     if(i===0)ctx.moveTo(x,y);else ctx.lineTo(x,y);
   });
-  ctx.closePath();ctx.fillStyle='rgba(184,150,46,.15)';ctx.fill();
-  ctx.strokeStyle='#B8962E';ctx.lineWidth=2;ctx.stroke();
+  ctx.closePath();ctx.fillStyle='rgba(210,181,92,.15)';ctx.fill();
+  ctx.strokeStyle='#D2B55C';ctx.lineWidth=2;ctx.stroke();
   axes.forEach(a=>{
     const r=Math.min(sc[a.key]/MAX,1)*maxR;
     const x=cx+Math.cos(a.angle)*r,y=cy+Math.sin(a.angle)*r;
