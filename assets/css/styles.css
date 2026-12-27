@@ -888,3 +888,8 @@ section[style*="var(--black)"] .btn,
 
 /* 27/12/2026 : espace sous l’en-tête unifié sur les pages formations et articles */
 .site-header + main.container { padding-top: 32px; }
+
+/* 27/12/2026 : encadrés crème avec liseré doré (choix d'Hugues, option 2) — plus de blanc sur fond crème */
+:root { --cream-card: #F5F0E8; }
+.card { border: 1px solid var(--gold); box-shadow: none; }
+.theme-block, .lb-benefit-item { background: var(--cream); border: 1px solid var(--gold); box-shadow: none; }
