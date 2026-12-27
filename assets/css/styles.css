@@ -885,3 +885,6 @@ img { height: auto; max-width: 100%; }
 section[style*="var(--black)"] .btn,
 .site-header .btn:hover, .home-hero .btn:hover, .page-hero .btn:hover,
 .lb-hero .btn:hover, section[style*="var(--black)"] .btn:hover { color: var(--gold); }
+
+/* 27/12/2026 : espace sous l’en-tête unifié sur les pages formations et articles */
+.site-header + main.container { padding-top: 32px; }
